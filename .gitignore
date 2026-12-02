@@ -1,0 +1,16 @@
+# Datasets and model weights
+data/
+*.pth
+*.pt
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db
