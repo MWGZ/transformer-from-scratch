@@ -18,11 +18,7 @@
 - 图像怎么变成 token 序列，`[CLS]` 和位置编码怎么加；
 - 一个小 ViT 在 CIFAR-10 上到底能跑到多少，数据增强、`[CLS]`、学习率调度分别有什么影响。
 
-更早的学习过程从 CIFAR-10 自建 CNN 开始，之后用 ResNet18 迁移学习做到 93.23%，再转向手写 Transformer。CNN / ResNet / 位置编码推导等更详细的过程记录在这份对话里：
-
-- [DeepSeek 分享：从 CNN 到手写 Transformer 的学习记录](https://chat.deepseek.com/share/nn5ai5vm095udbpq8k)
-
-本 README 只记录 **ViT 阶段** 的代码、实验和结果。
+更早的学习过程从 CIFAR-10 自建 CNN 开始，之后用 ResNet18 迁移学习做到 93.23%，再转向手写 Transformer。本 README 只记录 **ViT 阶段** 的代码、实验和结果。
 
 ## 2. 环境
 
@@ -273,5 +269,4 @@ tensorboard --logdir logs_ViT_train
 
 - Vaswani et al., *Attention Is All You Need*: [arXiv:1706.03762](https://arxiv.org/abs/1706.03762)
 - Dosovitskiy et al., *An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale*: [arXiv:2010.11929](https://arxiv.org/abs/2010.11929)
-- 从 CNN 到 Transformer 的学习过程记录：[DeepSeek 分享对话](https://chat.deepseek.com/share/nn5ai5vm095udbpq8k)
 - 完整实验结论与反思：[实验总结.md](实验总结.md)
